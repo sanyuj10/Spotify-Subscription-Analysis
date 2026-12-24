@@ -1,0 +1,31 @@
+question,metric,start,end,filter_column,filter_value,result_column,expected
+How much cash did March 2025 collect?,overview,2025-03,2025-03,,,collected_inr,98754.5
+What did we collect in February 2025?,overview,2025-02,2025-02,,,collected_inr,125148
+How much cash came in during January 2025?,overview,2025-01,2025-01,,,collected_inr,113827
+What were April 2025 cash collections?,overview,2025-04,2025-04,,,collected_inr,164620
+What were May 2025 cash collections?,overview,2025-05,2025-05,,,collected_inr,184329
+How many subscriptions were successfully charged in June 2025?,overview,2025-06,2025-06,,,paying_subscriptions,1307
+How many subscriptions had a bill in March 2025?,overview,2025-03,2025-03,,,billed_subscriptions,919
+How many unique listeners were active in February 2025?,activity,2025-02,2025-02,,,active_users,1129
+How many unique listeners were active in March 2025?,activity,2025-03,2025-03,,,active_users,1534
+How many listening minutes were logged in March 2025?,activity,2025-03,2025-03,,,minutes,330913
+What was cash per paying account in March 2025?,arppu,2025-03,2025-03,,,arppu_inr,131.15
+What was cash per paying account in June 2025?,arppu,2025-06,2025-06,,,arppu_inr,150.65
+How much did discounts contribute to the February to March 2025 cash change?,bridge,2025-02,2025-03,component,Discounts,change_inr,-17394.5
+How much did failed charges contribute to the February to March 2025 cash change?,bridge,2025-02,2025-03,component,Failed charges,change_inr,-16309
+What was the net change in cash from February to March 2025?,bridge,2025-02,2025-03,component,Net cash change,change_inr,-26393.5
+How much did bill list value contribute to the February to March 2025 cash change?,bridge,2025-02,2025-03,component,List value of bills,change_inr,7310
+What were Solo plan cash collections in March 2025?,plans,2025-03,2025-03,plan_id,solo,collected_inr,62805
+How many Household plan bills were there in March 2025?,plans,2025-03,2025-03,plan_id,household,bills,158
+How much was collected on Student plans in March 2025?,plans,2025-03,2025-03,plan_id,student,collected_inr,7857.5
+How many renewals failed in March 2025?,failures,2025-03,2025-03,status,failed_renewal,attempts,151
+What was the unpaid value of March 2025 renewal failures?,failures,2025-03,2025-03,status,failed_renewal,uncollected_inr,19635
+How many first charges failed in March 2025?,failures,2025-03,2025-03,status,failed_first,attempts,15
+How many March 2025 bills used the March offer?,promotions,2025-03,2025-03,promotion,march_offer,bills,365
+What was the March offer discount amount in March 2025?,promotions,2025-03,2025-03,promotion,march_offer,discount_inr,18609.5
+How many trials were eligible to convert in March 2025?,trials,2025-03,2025-03,,,eligible_trials,121
+How many trial conversions happened in March 2025?,trials,2025-03,2025-03,,,conversions,22
+What was the conversion rate as a percentage in February 2025?,trials,2025-02,2025-02,,,conversion_pct,61.11
+How many Household accounts switched to Solo in March 2025?,switches,2025-03,2025-03,old_plan,household,switches,76
+How many accounts cancelled in March 2025?,cancellations,2025-03,2025-03,,,cancellations,17
+What was the conversion rate as a percentage in March 2025?,trials,2025-03,2025-03,,,conversion_pct,18.18
