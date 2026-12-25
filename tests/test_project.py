@@ -14,7 +14,7 @@ from generate import DB, ROOT, build
 
 @pytest.fixture(scope="session")
 def fixture_db(tmp_path_factory):
-    path = tmp_path_factory.mktemp("synthetic") / "benchmark.duckdb"
+    path = tmp_path_factory.mktemp("case-study") / "benchmark.duckdb"
     build(path)
     return path
 
