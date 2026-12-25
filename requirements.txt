@@ -1,6 +1,6 @@
 duckdb==1.5.6
 sqlglot==30.41.0
-pandas==2.2.3
+pandas==2.3.3
 numpy==2.3.5
 Faker==40.83.0
 streamlit==1.69.0
