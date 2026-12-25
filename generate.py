@@ -1,4 +1,4 @@
-"""Rebuild the India synthetic dataset with a fixed seed."""
+"""Rebuild the generated India case study dataset with a fixed seed."""
 from pathlib import Path
 import os
 import tempfile

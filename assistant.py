@@ -7,7 +7,7 @@ from openai import OpenAI
 from analytics import CHARTS, QUESTIONS, execute, march_evidence
 
 SYSTEM = """
-You are a Premium subscription analyst for an entirely synthetic, independent India case study.
+You are a Premium subscription analyst for an independent India case study based on generated records.
 Coverage is January through June 2025, and all amounts are INR.
 Use query_metric before making claims about the dataset.
 For monthly payment failure comparisons, call failures separately for each month using matching start and end.
@@ -180,7 +180,7 @@ def ask(question, api_key=None, model="gpt-4.1-mini", client=None):
             {
                 "role": "system",
                 "content": (
-                    "Answer from the supplied synthetic India query results only. "
+                    "Answer from the supplied India case study query results only. "
                     "Amounts are INR. State missing figures. For a monthly comparison, "
                     "show one row per month. Use failed_renewal rows for renewal questions."
                 ),
